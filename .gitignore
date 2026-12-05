@@ -1,0 +1,25 @@
+build/
+DerivedData/
+node_modules/
+.wrangler/
+*.p8
+*.p12
+*.pem
+.env
+*.mobileprovision
+xcuserdata/
+.DS_Store
+# páginas baixadas dos sites (só usamos tema e referência, guardados em temas_brutos.json)
+fontes/lirio/
+fontes/my/
+fontes/*.html
+fontes/blivre/*.zip
+fontes/blivre/*.sql
+fontes/blivre/*.xml
+site/.wrangler/
+Distribuir/
+
+# motor de voz (baixe com ferramentas/baixar_sherpa.sh)
+Frameworks/
+site/voz/
+site/voz2/

@@ -109,7 +109,7 @@ struct CurveEditor: View {
             curve.points[i].x = min(max(x, lo), hi)
         }
         curve.points[i].y = y
-        readout = (curve.points[i].x, y)
+        readout = (curve.points[i].x, Double(y))
     }
 }
 
